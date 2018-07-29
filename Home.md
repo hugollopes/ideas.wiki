@@ -20,6 +20,7 @@ Idea 1:
 DEad idea!
 2)hacking / penetration testing of LTE....
 * needs more time exploring: finding a suitable hardware, if not too complex to explore.
+** Yves/hugo to talk to people and search hardware.( next 2 weeks)
 * good idea still for venture capital. might be worth to aproach a company.
 3)mobile phones without "blackbox hardware".
 4)game for stupid people.
