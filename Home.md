@@ -9,6 +9,9 @@ idea 1:
 1)backdoor less computer. , perhaps with base software installed.
 2)hacking / penetration testing of LTE....
 3)mobile phones without "blackbox hardware".
+4)game for stupid people.
+
+
 
 
 
